@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Shape</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- <div id="blocker">
+        <span>Loading</span>
+        <div id="loading-circle" class="hover-rotate"></div>
+    </div> -->
+
+    <div id="main-shape" class="square click" data-shape="square" data-color="red" data-event="click" >
+        <div></div>
+    </div>
+
+    <div id="settings">
+
+        <div>
+            <h2>shapes</h2>
+            <select name="" id="shapes-select">
+                <option value="square">square</option>
+                <option value="circle">circle</option>
+                <option value="triangle">triangle</option>
+            </select>
+        </div>
+
+        <div>
+            <h2>colors</h2>
+            <select name="" id="colors-select">
+                <option value="red">red</option>
+                <option value="blue">blue</option>
+                <option value="springgreen">springgreen</option>
+                <option value="purple">purple</option>
+                <option value="orange">orange</option>
+                <option value="deeppink">deeppink</option>
+                <option value="deepskyblue">deepskyblue</option>
+                <option value="white">white</option>
+            </select>
+        </div>
+
+        <div>
+            <h2>events</h2>
+            <select name="" id="events-select">
+                <option value="click">click</option>
+                <!-- <option value="double-click">double click</option> -->
+                <option value="hover-rotate">hover(rotate)</option>
+                <option value="hover-inflate">hover(inflate)</option>
+            </select>
+        </div>
+
+    </div>
+
+    <span id="credit"><a href="https://github/modydev10" target="_blank">github: modydev10</a></span>
+    <script src="script.js"></script>
+</body>
+</html>

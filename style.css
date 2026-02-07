@@ -1,0 +1,175 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace, sans-serif;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(
+        135deg,
+        yellow,
+        black);
+
+}
+
+
+#settings {
+    border: 2px solid #000;
+    background: #fff;
+    border-radius: 12px;
+    position: absolute;
+    top: 15px;
+    width: 50%;
+    height: 30%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+select {
+    outline: none;
+    /* background-color: deeppink; */
+    /* background-color: deepskyblue; */
+}
+
+
+#credit {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+}
+
+#credit a {
+    text-decoration: none;
+    color: #fff;
+}
+
+
+#main-shape {
+    /* background: blue; */
+    /* width: 80px; */
+    position: absolute;
+    aspect-ratio: 1;
+    inset: 0;
+    top: 50px;
+    margin: auto;
+    transition: 0.5s;
+    display: grid;
+    place-items: center;
+}
+
+.circle div {
+    width: 10px;
+    height: 50%;
+    background: #000;
+}
+
+/* background colors classes(old approach for changing the shape color) */
+/* .red {
+    background: #f00;
+    color: #f00
+}
+
+.blue {
+    background: #00f;
+    color: #00f
+}
+
+.springgreen {
+    background: springgreen;
+    color: springgreen
+} */
+
+
+
+/* shape classes */
+.square {
+    width: 100px;
+    aspect-ratio: 1;
+}
+
+.circle {
+    width: 100px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+
+.triangle {
+    /* 
+    the !important keyword is only needed if the triangle class 
+    is behind the colors classes but I will use it anyway
+    */
+    background: transparent !important;
+    border: 60px solid transparent;
+    border-bottom: 100px solid;
+    width: 0px;
+    height: 0px;
+    top: 0 !important;
+}
+
+
+
+/* events classes */
+
+.click:active {
+    /* box-shadow: 15px 15px #000; */
+    opacity: 0.5;
+}
+
+
+.hover-rotate {
+    animation: animation-name infinite 1s linear;
+}
+
+@keyframes animation-name {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+
+.hover-inflate:hover {
+    transform: scale(1.5);
+}
+
+
+
+
+
+/* #blocker {
+    width: 100vw;
+    height: 100vh;
+    background: #fff;
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#loading-circle {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: linear-gradient(
+        red 50%,
+        blue 50%
+    );
+}
+
+#blocker span {
+    font-size: 25px;
+} */
